@@ -7,13 +7,13 @@
   },
   "devDependencies": {
     "@builder.io/qwik": "1.4.5",
-    "@builder.io/qwik-city": "^1.4.5",
+    "@builder.io/qwik-city": "^1.19.0",
     "@types/node": "^20.11.19",
     "@unocss/reset": "^0.58.5",
     "typescript": "5.3.3",
     "undici": "^6.6.2",
     "unocss": "^0.58.5",
-    "vite": "^4.5.2",
+    "vite": "^5.4.21",
     "vite-tsconfig-paths": "4.3.1"
   },
   "dependencies": {
