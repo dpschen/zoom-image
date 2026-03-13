@@ -10,7 +10,7 @@
     "@unocss/reset": "^0.58.5",
     "typescript": "^5.3.3",
     "unocss": "^0.58.5",
-    "vite": "^4.5.2",
+    "vite": "^5.4.21",
     "vite-plugin-solid": "^2.10.1"
   },
   "dependencies": {
