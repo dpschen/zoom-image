@@ -8,8 +8,8 @@
   },
   "dependencies": {
     "@remix-run/css-bundle": "^2.6.0",
-    "@remix-run/node": "^2.6.0",
-    "@remix-run/react": "^2.6.0",
+    "@remix-run/node": "^2.17.2",
+    "@remix-run/react": "^2.17.4",
     "@remix-run/serve": "^2.6.0",
     "@unocss/reset": "^0.58.5",
     "@zoom-image/core": "latest",
