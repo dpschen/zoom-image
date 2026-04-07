@@ -16,7 +16,7 @@
     "@zoom-image/vue": "workspace:*",
     "eslint-config-custom": "workspace:*",
     "eslint-plugin-vue": "^9.21.1",
-    "vite": "^4.5.2",
+    "vite": "^6.4.2",
     "vitepress": "1.0.0-rc.45",
     "vue": "^3.4.19"
   }
